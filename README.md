@@ -34,4 +34,4 @@ This project recreates the front page of the 17 August 1988 edition of Nawa-i-Wa
   - zia_plane.png
   - diplomats.jpeg
 - README.md
-- Explanation.pdf
+- Web_Technologies_Assignment_1_Explanation.pdf
