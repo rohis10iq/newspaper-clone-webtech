@@ -13,20 +13,17 @@
 - **Source:** Archived historical newspaper scan
 
 ## Project Description
-This project recreates the front page of the 17 August 1988 edition of Nawa-i-Waqt using HTML. The layout closely mimics the multi-column structure of classic Urdu newspapers while using semantic HTML5 elements and inline/internal styling for formatting.
+This project recreates the front page of the 17 August 1988 edition of Nawa-i-Waqt using HTML5. The structure closely resembles the multi-column layout of traditional Urdu newspapers. The page uses semantic HTML elements and a table-based layout to simulate classic newspaper columns.
 
 ## Features Implemented
 - Proper HTML5 document structure
-- Semantic tags: `<header>`, `<section>`, `<article>`, `<main>`, `<aside>`, `<footer>`
-- Multi-column layout using CSS Grid
-- Responsive design
-- Heading hierarchy (h1–h4)
-- List implementation (`<ul>`)
-- Multiple images with `alt` attributes
-- Structured layout resembling historical newspaper format
+- Semantic tags: `<header>`, `<section>`, `<article>`, `<aside>`, `<footer>`
+- 3-column layout using `<table>`
+- Internal styling for layout and typography
+- Heading hierarchy (`h1` to `h4`)
+- Unordered list (`<ul>`) for structured information
+- Multi
 
-## Challenges Faced
-Recreating a classic newspaper layout without external CSS frameworks required careful structural planning. Ensuring responsiveness while maintaining historical layout resemblance was challenging. Semantic structuring and clean indentation were maintained to improve readability and validation compliance.
 
 ## Folder Structure
 - index.html

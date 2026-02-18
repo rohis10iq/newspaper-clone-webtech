@@ -81,11 +81,19 @@
             object-fit: cover;
         }
 
-        main.grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            gap: 18px;
+        /* table-based 3-column layout (used to match assignment requirement) */
+        table.layout {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 18px;
             margin-top: 18px;
+            table-layout: fixed;
+        }
+
+        table.layout td {
+            vertical-align: top;
+            padding: 0;
+            width: 33.3333%;
         }
 
         article.card {
@@ -125,8 +133,13 @@
 
         /* responsive */
         @media (max-width: 900px) {
-            main.grid {
-                grid-template-columns: 1fr;
+            table.layout {
+                border-spacing: 0 12px;
+            }
+            table.layout td {
+                display: block;
+                width: 100%;
+                padding: 0;
             }
             .hero {
                 flex-direction: column;
@@ -162,38 +175,46 @@
             </div>
         </section>
 
-        <main class="grid" role="main">
-            <article class="card">
-                <h3>National Reaction</h3>
-                <p>Political leaders across the country expressed deep sorrow over the sudden loss of the head of state. Emergency meetings were held in Islamabad to ensure a constitutional transition. Citizens gathered in major cities to follow developments.</p>
-                <h4 style="margin-bottom:6px">Government Measures</h4>
-                <ul>
-                    <li>Nationwide mourning declared</li>
-                    <li>Emergency cabinet session convened</li>
-                    <li>Security heightened across key cities</li>
-                </ul>
-                <figure>
-                    <img src="images/political_meet.png" alt="Political leaders meeting">
-                </figure>
-            </article>
+        <table class="layout" role="main" aria-label="Main news columns">
+            <tr>
+                <td>
+                    <article class="card">
+                        <h3>National Reaction</h3>
+                        <p>Political leaders across the country expressed deep sorrow over the sudden loss of the head of state. Emergency meetings were held in Islamabad to ensure a constitutional transition. Citizens gathered in major cities to follow developments.</p>
+                        <h4 style="margin-bottom:6px">Government Measures</h4>
+                        <ul>
+                            <li>Nationwide mourning declared</li>
+                            <li>Emergency cabinet session convened</li>
+                            <li>Security heightened across key cities</li>
+                        </ul>
+                        <figure>
+                            <img src="images/political_meet.png" alt="Political leaders meeting">
+                        </figure>
+                    </article>
+                </td>
 
-            <article class="card">
-                <h3>Main Report</h3>
-                <p>On 17 August 1988, a C‑130 military transport crashed near Bahawalpur shortly after takeoff. Senior military officials and foreign diplomats were reported onboard. Authorities launched an immediate technical investigation to determine the cause.</p>
-                <p style="color:var(--muted)">Official bulletins said more details will be released after technical teams complete their examination of the wreckage.</p>
-                <figure>
-                    <img src="images/zia_plane.png" alt="Military aircraft related image">
-                </figure>
-            </article>
+                <td>
+                    <article class="card">
+                        <h3>Main Report</h3>
+                        <p>On 17 August 1988, a C‑130 military transport crashed near Bahawalpur shortly after takeoff. Senior military officials and foreign diplomats were reported onboard. Authorities launched an immediate technical investigation to determine the cause.</p>
+                        <p style="color:var(--muted)">Official bulletins said more details will be released after technical teams complete their examination of the wreckage.</p>
+                        <figure>
+                            <img src="images/zia_plane.png" alt="Military aircraft related image">
+                        </figure>
+                    </article>
+                </td>
 
-            <article class="card">
-                <h3>International Response</h3>
-                <p>Foreign governments extended condolences, describing the crash as a significant political event for the region. Diplomatic missions in Islamabad coordinated closely with Pakistani authorities to monitor developments.</p>
-                <figure>
-                    <img src="images/diplomats.jpeg" alt="Diplomatic officials">
-                </figure>
-            </article>
-        </main>
+                <td>
+                    <article class="card">
+                        <h3>International Response</h3>
+                        <p>Foreign governments extended condolences, describing the crash as a significant political event for the region. Diplomatic missions in Islamabad coordinated closely with Pakistani authorities to monitor developments.</p>
+                        <figure>
+                            <img src="images/diplomats.jpeg" alt="Diplomatic officials">
+                        </figure>
+                    </article>
+                </td>
+            </tr>
+        </table>
 
         <section style="margin-top:18px">
             <article class="card">
