@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nawa-i-Waqt - 17 August 1988</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --max-width: 1000px;
+            --muted: #666;
+            --accent: #111;
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            background: #f7f6f3;
+            font-family: 'Merriweather', Georgia, serif;
+            color: #111;
+        }
+
+        .wrap {
+            max-width: var(--max-width);
+            margin: 28px auto;
+            padding: 18px;
+            background: #fff;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        header.mast {
+            border-bottom: 4px solid #111;
+            padding: 8px 0 12px;
+            text-align: center;
+        }
+
+        .mast h1 {
+            font-family: 'Merriweather', serif;
+            margin: 0;
+            font-size: 34px;
+            letter-spacing: 1px;
+        }
+
+        .mast .sub {
+            margin-top: 6px;
+            color: var(--muted);
+            font-family: Roboto, Arial, sans-serif;
+        }
+
+        .edition {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 12px;
+        }
+
+        .headline {
+            background: #111;
+            color: #fff;
+            padding: 18px;
+            text-align: center;
+            margin: 18px 0;
+        }
+
+        .headline h2 {
+            margin: 0;
+            font-family: Roboto, Arial, sans-serif;
+            font-size: 22px;
+        }
+
+        .hero {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .hero img {
+            border: 3px solid #eee;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        main.grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 18px;
+            margin-top: 18px;
+        }
+
+        article.card {
+            background: #faf8f6;
+            padding: 14px;
+            border: 1px solid #eee;
+        }
+
+        article.card h3 {
+            margin-top: 0;
+            font-family: Roboto, Arial, sans-serif;
+        }
+
+        figure {
+            margin: 10px 0;
+        }
+
+        figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .notice {
+            border: 2px solid #111;
+            padding: 12px;
+            margin-top: 18px;
+            background: #fff;
+        }
+
+        footer {
+            margin-top: 18px;
+            font-size: 13px;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        /* responsive */
+        @media (max-width: 900px) {
+            main.grid {
+                grid-template-columns: 1fr;
+            }
+            .hero {
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero img {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header class="mast">
+            <h1>Nawa-i-Waqt</h1>
+            <div class="sub">Voice of the Time — <strong>Wednesday, 17 August 1988</strong></div>
+        </header>
+
+        <div class="edition">
+            <div style="font-family:Roboto,Arial,sans-serif;color:var(--muted)">National Edition • Islamabad</div>
+            <div style="font-family:Roboto,Arial,sans-serif;color:var(--muted)">Price: PKR 3</div>
+        </div>
+
+        <section class="headline">
+            <h2>President Zia‑ul‑Haq Dies in Military Aircraft Crash Near Bahawalpur</h2>
+        </section>
+
+        <section class="hero">
+            <img src="images/zia_portrait.png" alt="Portrait of President Zia-ul-Haq" width="200">
+            <div style="flex:1">
+                <p style="margin-top:0;color:var(--muted)">President Muhammad Zia‑ul‑Haq was killed when a military aircraft crashed near Bahawalpur on 17 August 1988. The C‑130 carried senior military leaders and diplomats; investigations are ongoing.</p>
+                <p style="margin:0;color:var(--muted)">Below: accounts from national, international and military sources.</p>
+            </div>
+        </section>
+
+        <main class="grid" role="main">
+            <article class="card">
+                <h3>National Reaction</h3>
+                <p>Political leaders across the country expressed deep sorrow over the sudden loss of the head of state. Emergency meetings were held in Islamabad to ensure a constitutional transition. Citizens gathered in major cities to follow developments.</p>
+                <h4 style="margin-bottom:6px">Government Measures</h4>
+                <ul>
+                    <li>Nationwide mourning declared</li>
+                    <li>Emergency cabinet session convened</li>
+                    <li>Security heightened across key cities</li>
+                </ul>
+                <figure>
+                    <img src="images/political_meet.png" alt="Political leaders meeting">
+                </figure>
+            </article>
+
+            <article class="card">
+                <h3>Main Report</h3>
+                <p>On 17 August 1988, a C‑130 military transport crashed near Bahawalpur shortly after takeoff. Senior military officials and foreign diplomats were reported onboard. Authorities launched an immediate technical investigation to determine the cause.</p>
+                <p style="color:var(--muted)">Official bulletins said more details will be released after technical teams complete their examination of the wreckage.</p>
+                <figure>
+                    <img src="images/zia_plane.png" alt="Military aircraft related image">
+                </figure>
+            </article>
+
+            <article class="card">
+                <h3>International Response</h3>
+                <p>Foreign governments extended condolences, describing the crash as a significant political event for the region. Diplomatic missions in Islamabad coordinated closely with Pakistani authorities to monitor developments.</p>
+                <figure>
+                    <img src="images/diplomats.jpeg" alt="Diplomatic officials">
+                </figure>
+            </article>
+        </main>
+
+        <section style="margin-top:18px">
+            <article class="card">
+                <h3>Funeral and State Arrangements</h3>
+                <p>The government announced that full state honors would be observed during funeral proceedings. Military and civilian officials jointly coordinated national ceremonies; additional security measures were put in place in major cities.</p>
+            </article>
+        </section>
+
+        <aside class="notice" aria-label="Public Notice">
+            <strong>Public Notice:</strong> Government offices and educational institutions will remain closed as a mark of respect. Citizens are advised to remain calm and await official updates via national broadcasts.
+        </aside>
+
+        <footer>
+            <div>Published by Nawa‑i‑Waqt — 17 August 1988</div>
+            <div style="margin-top:6px;color:var(--muted)">This page is a recreated historical layout for educational purposes.</div>
+        </footer>
+    </div>
+</body>
+</html>
